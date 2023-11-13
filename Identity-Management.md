@@ -7,7 +7,7 @@ For the login process, the "**Login**" button is readily accessible when opening
 
 Also, the application supports the "**Forgot Password**" functionality using the email integration and account recovery.
 
-Below mock-up may help to understand the Identity process on the front-end side of the our web application.
+Mock-up below may help to understand the Identity process on the front-end side of the our web application.
 
 ![image](https://github.com/YuriyKiss/LNUScheduler/assets/55743910/af03b924-781d-4173-878d-a4efc48a985d)
 
