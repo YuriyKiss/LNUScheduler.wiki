@@ -1,7 +1,7 @@
 This page includes analytics model for our application.
 <br>The grid below describes metric names, their type, their appropriate functional requirement and how we can use that metric.
 
-# Functional requirements for user
+# Analytics model
 | #  | Metric Name | Type(Description) | Functional requirement | Usage |
 | -  | :---        | :--- | :---                   | :---  |
 | 1  | User registered | None | User requirement 2 | Used to track amount of registered users. |
