@@ -8,7 +8,7 @@ This page includes analytics model for our application.
 | 2  | User logged in | string(userID)<br>DateTime(time) | User requirement 4, 6 | Used to track retention and churn rate, i.e. how often and for how long do users use the application. |
 | 3  | Password restored | string(userID)<br>bool(isSuccess) | User requirement 10 | Used to keep track of suspicious activity per userID. |
 | 4  | User log in failure | string(userID)<br>DateTime(time)| User requirement 6 | Used to keep track of suspicious activity per userID. |
-| 5  | User logged out | string(userID) | User requirement 11 | Used to track user time spent in application. |
+| 5  | User logged out | string(userID)<br>DateTime(time) | User requirement 11 | Used to track user time spent in application. |
 | 6  | Notification updated | Enum:<br>0 - Email<br>1 - Phone | User requirement 13 | Used to track preferred way of receiving communications. |
 | 7  | Password changed | string(userID) | User requirement 15 | Used to track password changes. |
 | 8  | Email changed | string(userID) | User requirement 16 | Used to track email changes. |
