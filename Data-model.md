@@ -49,7 +49,7 @@ All IDs are created using IDENTITY functionality.
 
 ### Entity Relationship Diagram (ERD)
 
-![Blank diagram (1)](https://github.com/YuriyKiss/LNUScheduler/assets/55743910/c806ccfb-c898-4609-8422-35a18b04cffd)
+![image](https://github.com/YuriyKiss/LNUScheduler/assets/74023154/afb27722-fcde-40af-a5a3-68a23278b3db)
 
 ## Data retention policy
 
