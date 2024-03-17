@@ -3,7 +3,7 @@
 
 # Needed Resources 
 
-Human Resources:
+Allocated Resources:
 * Project Manager
 * Full Stack Developer
 * QA Expert
