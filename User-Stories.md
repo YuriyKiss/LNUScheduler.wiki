@@ -1,6 +1,5 @@
 This page showcases user stories prepared for the project.
 
-# User Story
 | # | User Story |
 | - | :--- |
 | 1 | As an unregistered user, I want to see the Login and Register buttons, so that I can access the authentication features. |
