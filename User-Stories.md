@@ -1,5 +1,6 @@
 This page showcases user stories prepared for the project.
 
+## Authentication and Authorization
 | # | User Story |
 | - | :--- |
 | 1 | As an unregistered user, I want to see the Login and Register buttons, so that I can access the authentication features. |
@@ -14,6 +15,10 @@ This page showcases user stories prepared for the project.
 | 10 | As a user, I want to be directed to the registration page when I click the "Sign up" button on the login page, so that I can easily register for an account. |
 | 11 | As a user who forgot my password, I want to receive an email with steps to restore my password when I click the "Forgot password" button on the login page, so that I can regain access to my account. |
 | 12 | As a registered user, I want to see a "Logout" button and be able to log out after pressing it, so that I can securely end my session. |
+
+## User Settings
+| # | User Story |
+| - | :--- |
 | 13 | As a registered user, I want to access the settings page, so that I can manage my account preferences. |
 | 14 | As a registered user, I want to change my notification settings while on the settings page, so that I can control how I receive notifications. |
 | 15 | As a registered user, I want to have options for email and phone number notifications, so that I can choose my preferred notification method. |
@@ -22,11 +27,19 @@ This page showcases user stories prepared for the project.
 | 18 | As a registered user, I want to add an event template while on the settings page, so that I can easily create new events. |
 | 19 | As a registered user, I want to select any of my existing event templates while on the settings page, so that I can reuse them for new events. |
 | 20 | As a registered user, I want to delete my account while on the settings page, so that I can permanently remove my profile. |
+
+## Schedule Management
+| # | User Story |
+| - | :--- |
 | 21 | As a registered user, I want to see a list of my existing schedules on the main page, so that I can easily access them. |
 | 22 | As a registered user, I want to modify the name of my existing schedules on the main page, so that I can organize them efficiently. |
 | 23 | As a registered user, I want to remove my existing schedules on the main page, so that I can declutter my schedules list. |
 | 24 | As a user attempting to delete a schedule, I want to receive a confirmation popup with "Delete" and "Cancel" buttons, so that I can confirm my decision before deleting. |
 | 25 | As a registered user, I want to create new schedules on the main page, so that I can organize my events effectively. |
+
+## Event Management
+| # | User Story |
+| - | :--- |
 | 26 | As a registered user, I want to see my events in a schedule I've created while on the schedule page, so that I can keep track of them easily. |
 | 27 | As a registered user, I want to add new events to my schedule while on the schedule page, so that I can plan my activities efficiently. |
 | 28 | As a user creating an event, I want the event creation page to include fields for "Date", "Time", "Duration", "Place", "Description", and "Links", along with a "Notify me" checkbox, so that I can provide necessary details for the event. |
@@ -35,6 +48,10 @@ This page showcases user stories prepared for the project.
 | 31 | As a user, I want to modify my events, so that I can make changes as needed. |
 | 32 | As a user, I want to delete my events while on the schedule page, so that I can remove unwanted or outdated events. |
 | 33 | As a user attempting to delete an event, I want to receive a confirmation popup with "Delete" and "Cancel" buttons, so that I can confirm my decision before deleting the event. |
+
+## Non-Functional
+| # | User Story |
+| - | :--- |
 | 34 | As a user, I want the application to load and be usable within 1 second at most, so that I can quickly access its features. |
 | 35 | As a system administrator, I want the system to support at least 500 simultaneous users, so that it can handle high traffic loads efficiently. |
 | 36 | As a user, I want the response time for queries and updates to be not over 100 ms, so that I can interact with the system without experiencing delays. |
