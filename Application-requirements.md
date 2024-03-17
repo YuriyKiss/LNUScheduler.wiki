@@ -6,30 +6,36 @@ This page includes the functional and non-functional requirements of the project
 | 1 | The unregistered users shall be able to see the Login and Register buttons. |
 | 2 | The unregistered users shall be able to create new accounts after pressing the Register button. |
 | 3 | Registration page shall include these fields: "First Name", "Last Name", "E-mail", and "Password". |
-| 4 | Unregistered users shall be able to log into their account with data used during registration. |
-| 5 | The login page shall include "E-mail" and "Password" fields, "Remember me" checkbox, "Log in", "Sign up" and "Forgot password" buttons. |
-| 6 | The login page shall inform the user whether the login process was completed successfully or an error has occurred after pressing the "Login" button. |
-| 7 | The login page shall propose user sign up whenever an error occurs. |
-| 8 | The user shall stay authorized after leaving the website page until he decides to log out himself in case the "Remember me" checkbox was set active during the login process. |
-| 9 | User shall be transferred to registration page after pressing the "Sign up" button on log in page. |
-| 10 | An e-mail that specifies steps to restore password shall be sent to user after pressing "Forgot password" button on log in page. |
-| 11 | The registered users shall be able to see "Logout" button and be able to log out after pressing it. |
-| 12 | Registered users shall be able to access setting page. |
-| 13 | Registered users shall be able to change their notifications option while on settings page. |
-| 14 | There shall be two notification options for registered users: using e-mail and using their phone number if user specified the aforementioned phone number. |
-| 15 | Registered users shall be able to change their password using their old password while on settings page. |
-| 16 | Registered users shall be able to change their e-mail address while on settings page. |
-| 17 | Registered users shall be able to add an event template while on settings page. |
-| 18 | Registered users shall be able to select any of their existing event templates while on settings page. |
-| 19 | Registered users shall be able to see list of their existing schedules while on main page. |
-| 20 | Registered users shall be able to modify the name of their existing schedules and to remove said schedules while on main page. |
-| 21 | Registered users shall be able to create new schedules while on main page. |
-| 22 | Registered users shall be able to see their events in a schedule they have created while on schedule page. |
-| 23 | Registered users shall be able to add new events to their schedule while on schedule page. |
-| 24 | Event creation page shall include "Date", "Time", "Duration", "Place", "Description" and "Links" fields and a "Notify me" checkbox. |
-| 25 | Users shall receive notifications via selected method when event time is coming and "Notify me" checkbox was selected during event creation process. |
-| 26 | Users shall be able to delete their events while on schedule page. |
-| 27 | Event deletion process should ensure users really want to delete said event by sending popup message with "Delete" and "Cancel" buttons. |
+| 4 | Registration page shall be easily navigated and shall guide users throughout the registration process. |
+| 5 | Unregistered users shall be able to log into their account with data used during registration. |
+| 6 | The login page shall include "E-mail" and "Password" fields, "Remember me" checkbox, "Log in", "Sign up" and "Forgot password" buttons. |
+| 7 | The login page shall inform the user whether the login process was completed successfully or an error has occurred after pressing the "Login" button. |
+| 8 | The login page shall propose user sign up whenever an error occurs. |
+| 9 | The user shall stay authorized after leaving the website page until he decides to log out himself in case the "Remember me" checkbox was set active during the login process. |
+| 10 | User shall be transferred to registration page after pressing the "Sign up" button on login page. |
+| 11 | An e-mail that specifies steps to restore password shall be sent to user after pressing "Forgot password" button on log in page. |
+| 12 | The registered users shall be able to see "Logout" button and be able to log out after pressing it. |
+| 13 | Registered users shall be able to access setting page. |
+| 14 | Registered users shall be able to change their notifications option while on settings page. |
+| 15 | There shall be two notification options for registered users: using e-mail and using their phone number if user specified the aforementioned phone number. |
+| 16 | Registered users shall be able to change their password using their old password while on settings page. |
+| 17 | Registered users shall be able to change their e-mail address while on settings page. |
+| 18 | Registered users shall be able to add an event template while on settings page. |
+| 19 | Registered users shall be able to select any of their existing event templates while on settings page. |
+| 20 | Registered users shall be able to delete their account while on settings page. |
+| 21 | Registered users shall be able to see list of their existing schedules while on main page. |
+| 22 | Registered users shall be able to modify the name of their existing schedules while on main page. |
+| 23 | Registered users shall be able to remove their existing schedules while on main page. |
+| 24 | Schedule deletion process should ensure users really want to delete said schedule by sending popup message with "Delete" and "Cancel" buttons. |
+| 25 | Registered users shall be able to create new schedules while on main page. |
+| 26 | Registered users shall be able to see their events in a schedule they have created while on schedule page. |
+| 27 | Registered users shall be able to add new events to their schedule while on schedule page. |
+| 28 | Event creation page shall include "Date", "Time", "Duration", "Place", "Description" and "Links" fields and a "Notify me" checkbox. |
+| 29 | Event creation process shall be clear to users with proper tips on what each field means. |
+| 30 | Users shall receive notifications via selected method when event time is coming and "Notify me" checkbox was selected during event creation process. |
+| 31 | Users shall be able to modify their events. |
+| 32 | Users shall be able to delete their events while on schedule page. |
+| 33 | Event deletion process should ensure users really want to delete said event by sending popup message with "Delete" and "Cancel" buttons. |
 
 # Non-Functional requirements
 ## Performance
