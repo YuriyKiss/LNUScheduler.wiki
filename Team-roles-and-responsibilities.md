@@ -109,7 +109,7 @@
 - **Deployment and Maintenance:**
   - Assist in the deployment of the application to the cloud environment, and perform routine maintenance and updates to ensure ongoing stability and performance.
 
-## **Roles Assignments:**
+## **Roles Assignments**
 
 **Volodymyr Morozov** - Project Manager: Overseeing project management to keep the project aligned with its goals.
 
