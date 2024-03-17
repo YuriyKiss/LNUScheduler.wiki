@@ -1,4 +1,4 @@
-**Role:** Project Manager
+## **Role:** Project Manager
 
 **Description**: Project manager is responsible for the overall success of the LNU Schedule application development. This role involves coordinating project efforts, managing timelines and resources, and acting as the primary communicator between stakeholders and the development team.  
 
@@ -24,7 +24,7 @@
   - Generate detailed progress reports and organize review sessions.
   - Solicit stakeholder feedback and adjust project direction accordingly.
 
-**Role:** Technical Lead
+## **Role:** Technical Lead
 
 **Description**: Technical lead is responsible for guiding the technical direction of the application. This role involves defining the application's architecture, ensuring the use of appropriate technologies and methodologies, and leading the development team towards achieving high-quality software development. The Technical Lead collaborates closely with the Project Manager to align technical strategies with project objectives, oversees the coding standards and integrates system components.  
 
@@ -48,7 +48,7 @@
   - Ensure the creation of detailed technical documentation for the application, including system architecture, API documentation, and deployment guides.
   - Promote knowledge sharing sessions within the team to disseminate technical insights and lessons learned.
 
-**Role:** Quality Assurance Expert
+## **Role:** Quality Assurance Expert
 
 **Description**: Quality assurance expert ensures that the application meets the highest quality standards. This role involves developing testing strategies, creating and executing test plans, and implementing automated tests. He works closely with the development team to identify, document, and resolve defects.  
 
@@ -67,7 +67,7 @@
 - **Compliance and Standards Adherence:**
   - Ensure testing processes and the application itself comply with relevant industry standards and regulations. Stay updated on best practices and emerging trends in software quality assurance.
 
-**Role:** Cloud Professional
+## **Role:** Cloud Professional
 
 **Description**: Cloud professional manages a robust cloud environment for the application, focusing on scalability, performance, and security. This role is instrumental in automating deployment processes, monitoring system performance, and implementing effective disaster recovery strategies.  
 
@@ -86,7 +86,7 @@
 - **Leveraging Advanced Cloud Technologies:**
   - Explore and adopt advanced cloud technologies and services that can enhance the application's features, scalability, or user experience.
 
-**Role:** Full Stack Developer
+## **Role:** Full Stack Developer
 
 **Description**: Full stack developer plays a critical role in the development of the LNU Schedule application, handling both front-end and back-end development tasks.  
 
@@ -109,7 +109,7 @@
 - **Deployment and Maintenance:**
   - Assist in the deployment of the application to the cloud environment, and perform routine maintenance and updates to ensure ongoing stability and performance.
 
-**Roles Assignments:**
+## **Roles Assignments:**
 
 **Volodymyr Morozov** - Project Manager: Overseeing project management to keep the project aligned with its goals.
 
