@@ -4,6 +4,13 @@
 **LNU Scheduler** is specifically designated to be your personal life-changing calendar and scheduler.
 The solution created includes several applications combined into one solution. 
 
+The LNU Scheduler project aims to address the following problems:
+
+- Lack of a comprehensive scheduling tool tailored specifically for the needs of students, faculty, and staff at LNU.
+- Difficulty in managing and coordinating academic, work-related, and personal commitments due to the absence of an integrated scheduling solution.
+- Inefficient use of time and resources caused by manual scheduling processes and reliance on disparate calendar systems.
+- Challenges in ensuring timely communication and collaboration among LNU community members regarding schedules, events, and deadlines.
+
 **Platforms**: Web
 
 **OS**: Multiplatform
@@ -26,6 +33,14 @@ The objectives which mutually support the milestones and deliverables for this p
 4. Improve service stability and performance
 5. Implement unit and integration testing in existing applications, add quality standards and checks
 6. No P1-2 defects in production
+
+### Target Audience
+
+The target audience for the LNU Scheduler project includes:
+
+- Students at LNU (Lviv National University) who need an efficient scheduling tool to manage their academic and personal tasks.
+- Faculty and staff members of LNU who require a reliable calendar system for organizing their work schedules, meetings, and appointments.
+- Any individuals, such as alumni or external collaborators, associated with LNU who could benefit from a centralized scheduling platform.
 
 ## Project Scope
 #### Deliverables
