@@ -1,0 +1,18 @@
+Smoke Tests (31 test case):
+[Smoke Testing.pdf](https://github.com/YuriyKiss/LNUScheduler/files/14971574/Smoke.Testing.pdf)
+
+Detailed Manual Tests (62 test cases):
+[Manual Testing.pdf](https://github.com/YuriyKiss/LNUScheduler/files/14971575/Manual.Testing.pdf)
+
+
+List of found defects:
+# **Incorrect state of the event template on the settings page**: While the selected event template is saved on the back-end, the front-end does not update it correctly.
+# **Session timeout inconsistencies**: User sessions do not consistently timeout after the designated period of inactivity, posing a security risk.
+# **Password restoration links do not timeout**: Links to restore passwords do not have an expiration date, which is a serious risk for security.
+# **Mobile responsiveness issues on tablets**: The website does not correctly adjust to different tablet screen sizes, causing layout breaks and overlapping elements.
+# **Slow load times under high user load**: During peak traffic times, the website experiences slower load times than acceptable thresholds.
+# **Password reset function flaw**: Password reset process can be initiated multiple times without any limit.
+# **Overlapping text on mobile devices**: On smaller mobile screens, text overlaps on the settings page.
+# **Incorrect login data message**: While trying to login under non-existent e-mail and/or username, message displayed clearly states that this user was not created. This should be changed to the same message when username/password does not match, otherwise it will create security risk and make it easier to brute-force accounts.
+# **Brute-force attacks are possible**: There is no limit to trying to log into the account.
+# **Inconsistency on different browsers**: Pages do not render properly on Microsoft Edge and Internet Explorer.
