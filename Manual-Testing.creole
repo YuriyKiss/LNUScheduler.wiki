@@ -1,8 +1,8 @@
 Smoke Tests (31 test case):
-[Smoke Testing.pdf](https://github.com/YuriyKiss/LNUScheduler/files/14971574/Smoke.Testing.pdf)
+https://github.com/YuriyKiss/LNUScheduler/blob/master/Smoke%20Testing.pdf
 
 Detailed Manual Tests (62 test cases):
-[Manual Testing.pdf](https://github.com/YuriyKiss/LNUScheduler/files/14971575/Manual.Testing.pdf)
+https://github.com/YuriyKiss/LNUScheduler/blob/master/Manual%20Testing.pdf
 
 
 List of found defects:
